@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-      - run: unzip -o evidenta-android.zip (1) -d p && gradle -p p assembleDebug
+      - run: unzip -o "evidenta-android (1).zip" -d p && gradle -p p assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: evidenta-apk
